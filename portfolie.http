@@ -1,0 +1,6 @@
+@portfolie_HostAddress = http://localhost:5089
+
+GET {{portfolie_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

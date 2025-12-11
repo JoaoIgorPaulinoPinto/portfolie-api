@@ -1,0 +1,8 @@
+D:\Projects\Backend\portifolie-api\portfolie\obj\Debug\net9.0\portfolie.csproj.AssemblyReference.cache
+D:\Projects\Backend\portifolie-api\portfolie\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Projects\Backend\portifolie-api\portfolie\obj\Debug\net9.0\portfolie.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Backend\portifolie-api\portfolie\obj\Debug\net9.0\portfolie.AssemblyInfoInputs.cache
+D:\Projects\Backend\portifolie-api\portfolie\obj\Debug\net9.0\portfolie.AssemblyInfo.cs
+D:\Projects\Backend\portifolie-api\portfolie\obj\Debug\net9.0\portfolie.csproj.CoreCompileInputs.cache
+D:\Projects\Backend\portifolie-api\portfolie\obj\Debug\net9.0\portfolie.MvcApplicationPartsAssemblyInfo.cs
+D:\Projects\Backend\portifolie-api\portfolie\obj\Debug\net9.0\portfolie.MvcApplicationPartsAssemblyInfo.cache
